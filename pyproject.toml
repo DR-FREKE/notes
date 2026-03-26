@@ -1,0 +1,19 @@
+[project]
+name = "notes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.3.1",
+]
+
+
+# to prevent this error
+# Failed to build notes @ file:///Users/solomonndifereke/Documents/freke/fullstack-practise/cli-practise/notes
+[tool.setuptools]
+py-modules = ["notes", "crud"]
+
+# entrypoint
+[project.scripts]
+notes = "notes:cli" # this is the command to run the CLI...it means create a terminal command called "mycli" that runs the CLI function inside mycli/cli.py

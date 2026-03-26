@@ -1,0 +1,73 @@
+.env
+.env.*
+!.env.example
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Packaging / build artifacts
+build/
+dist/
+downloads/
+eggs/
+*.egg-info/
+.eggs/
+parts/
+sdist/
+wheels/
+wheelhouse/
+*.egg
+
+# Test / coverage
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers / other tooling
+dmypy.json
+.pyre/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Django instance (harmless default)
+instance/
+
+# OS files (macOS)
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.iml
+*.iml
+
+# Keep your existing egg-info ignore (project-specific)
+.notes.egg-info/
